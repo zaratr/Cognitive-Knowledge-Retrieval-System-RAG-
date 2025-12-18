@@ -1,0 +1,15 @@
+# Environment variables
+.env
+venv/
+__pycache__/
+
+# Docker
+.dockerignore
+
+# Data and Database (don't commit actual data)
+data/
+chroma_db/
+*.pdf
+
+# System
+.DS_Store
